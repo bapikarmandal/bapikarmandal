@@ -13,6 +13,13 @@
   </p>
 </div>
 
+## Table of Contents
+
+- [Hi, I'm Bapikar 👋](#hi-im-bapikar-)
+- [What I Work With](#what-i-work-with)
+- [Selected Work](#selected-work)
+- [GitHub Snapshot](#github-snapshot)
+
 ## Hi, I'm Bapikar 👋
 
 I'm an entry-level full-stack developer from Malda, West Bengal, India. I enjoy turning practical ideas into clean, dependable web applications—especially products with thoughtful user flows, secure authentication, and well-structured data.
